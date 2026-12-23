@@ -2,6 +2,7 @@
 
 
 import React from 'react'
+import Home from './Home'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Paitents from './Paitents'
 import Navbar from './Navbar'
@@ -12,7 +13,7 @@ export default function App() {
     <BrowserRouter>
       <Navbar />
       <Routes>
-        <Route path='/' element />
+        <Route path='/' element={<Home/>} />
         <Route path='/add-doctor' element={<AddDoctor />} />
         <Route path='/paitents' element={<Paitents />} />
       </Routes>
